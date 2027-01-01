@@ -1,4 +1,6 @@
-yes scaffold is fixed :)
+thank freebuff for visuals holy :O
+
+i can't code visuals
 
 ## Building
 
