@@ -1,6 +1,4 @@
-Bypasses are mid. Use at your own risk (or wait until a good update)
-
-Thank FreeBuff for visuals, holy. I couldn't make a good UI design if I tried
+HEAVILY SKIDDED CLIENT !!!
 
 ## Building
 
