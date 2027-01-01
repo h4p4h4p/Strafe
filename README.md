@@ -2,6 +2,8 @@ thank freebuff for visuals holy :O
 
 i can't code visuals
 
+Join discord at https://discord.gg/WBXy4Xcq3
+
 ## Building
 
 Requirements: **JDK 8** and **Gradle 4.10.x**. ForgeGradle 2.1 does not run on newer Gradle,
